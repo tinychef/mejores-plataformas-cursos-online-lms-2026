@@ -1,5 +1,7 @@
 # Cursos online en 2026: crear tu propia academia vs. vender en un marketplace vs. clases 1 a 1
 
+![Comparativa 2026 — TonyCiencia](banner.png)
+
 Esta comparativa arrancó por una pregunta que nos llegó seguido al canal: "¿en qué plataforma subo mi curso?". Y la respuesta corta es que la pregunta está mal planteada, porque no estás eligiendo entre tres competidores del mismo producto — estás eligiendo entre tres modelos de negocio completamente distintos que compiten por la misma palabra ("cursos online") sin resolver el mismo problema.
 
 Una cosa es construir tu propia escuela con tu marca y quedarte con el 100% del control (y del riesgo de conseguir alumnos vos mismo). Otra muy distinta es subir tu curso a un marketplace gigante que ya tiene el tráfico, a cambio de resignar precio y marca. Y otra completamente aparte es ni siquiera vender un curso grabado, sino ofrecer clases en vivo 1 a 1 con un humano del otro lado. Antes de mirar la tabla, vale la pena tener claro cuál de esos tres problemas es el tuyo.
